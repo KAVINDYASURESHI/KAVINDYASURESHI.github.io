@@ -536,7 +536,8 @@
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
+    <li><a href="#projects">Completed Projects</a></li>
+    <li><a href="#in-progress-projects">In Progress</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -575,7 +576,7 @@
     <div class="about-text reveal">
       <p>I'm an <strong>AI Engineer, Software Developer, Data Scientist, and Data Analyst</strong> based in Abu Dhabi, with a BSc in Statistics & Operations Research from the University of Peradeniya, Sri Lanka. My academic background includes <strong>Statistics, Computer Science, Mathematics, and Operations Research</strong>.</p>
       <p>At <strong>CentrePal Lanka</strong>, I worked on AI-powered customer support and backend systems using <strong>C#, .NET Core, Azure OpenAI, and NLP services</strong>. My work included multilingual translation, knowledge-base retrieval with RAG, AI-assisted customer inquiry handling, sentiment analysis, conversation summarization, and analytics APIs.</p>
-      <p>My independent portfolio includes machine learning and computer vision projects built with <strong>Python, scikit-learn, TensorFlow/Keras, OpenCV, and Flask</strong>, including a cardiovascular risk prediction web app, face recognition attendance, handwritten Sinhala character recognition, MRI image segmentation, and a CNN-based cat-and-dog classifier in development.</p>
+      <p>My independent portfolio includes machine learning and computer vision projects built with <strong>Python, scikit-learn, TensorFlow/Keras, OpenCV, and Flask</strong>, including a cardiovascular risk prediction web app, face recognition attendance, handwritten Sinhala character recognition, MRI image segmentation, lane detection, and a CNN-based cat-and-dog image classifier. I am also working on six new deep-learning and forecasting projects.</p>
       <p>I combine <strong>statistical thinking, data analysis, model development, and software engineering</strong> to build practical data-driven applications.</p>
     </div>
     <div class="about-stats reveal">
@@ -584,8 +585,8 @@
         <div class="stat-label">Years Software Experience</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">6</div>
-        <div class="stat-label">ML / CV Projects</div>
+        <div class="stat-num">6 + 6</div>
+        <div class="stat-label">Completed · In Progress Projects</div>
       </div>
       <div class="stat-card">
         <div class="stat-num">BSc</div>
@@ -694,7 +695,7 @@
 <!-- PROJECTS -->
 <section id="projects">
   <p class="section-label reveal">Independent Work</p>
-  <h2 class="section-title reveal">ML <span>Projects</span></h2>
+  <h2 class="section-title reveal">Completed <span>Projects</span></h2>
   <div class="gold-line reveal"></div>
   <div class="projects-grid">
 
@@ -767,11 +768,13 @@
         <span class="stack-tag">NumPy</span>
         <span class="stack-tag">Matplotlib</span>
       </div>
+    </div>
+
     <div class="project-card reveal">
       <span class="project-icon">🐶</span>
       <div class="project-name">Dog vs. Cat Image Classifier</div>
-      <div class="project-algo">Convolutional Neural Network (CNN) · In Development</div>
-      <p class="project-desc">Developing an image classification application to distinguish cats from dogs. The workflow includes grayscale image preprocessing, CNN training and validation, model checkpoint comparison, and webcam-based inference experiments.</p>
+      <div class="project-algo">Convolutional Neural Network (CNN) · Image Classification</div>
+      <p class="project-desc">Built a cat-and-dog image classification workflow with grayscale image preprocessing, CNN training and validation, model checkpoint comparison, and webcam-based inference experiments.</p>
       <div class="project-stack">
         <span class="stack-tag">Python</span>
         <span class="stack-tag">TensorFlow / Keras</span>
@@ -779,6 +782,64 @@
         <span class="stack-tag">NumPy</span>
         <a class="stack-tag" href="https://github.com/KAVINDYASURESHI/cat-dog-CNN-classifier" target="_blank" rel="noopener">View GitHub ↗</a>
       </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS IN PROGRESS -->
+<section id="in-progress-projects">
+  <p class="section-label reveal">Currently Building</p>
+  <h2 class="section-title reveal">Projects in <span>Progress</span></h2>
+  <div class="gold-line reveal"></div>
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <span class="project-icon">🚗</span>
+      <div class="project-name">Autonomous Driving Steering Prediction</div>
+      <div class="project-algo">CNN · Steering Angle Regression</div>
+      <p class="project-desc">Working on a CNN-based model to learn steering-angle predictions from driving images, exploring image preprocessing, model training, and evaluation for autonomous-driving scenarios.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">CNN</span><span class="stack-tag">Computer Vision</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-icon">📈</span>
+      <div class="project-name">Stock Price Forecasting</div>
+      <div class="project-algo">RNN / LSTM · Time-Series Forecasting</div>
+      <p class="project-desc">Exploring recurrent neural networks and LSTM models to learn temporal patterns in historical stock-price data and evaluate forecasting performance on held-out time periods.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">RNN</span><span class="stack-tag">LSTM</span><span class="stack-tag">Time Series</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-icon">🖼️</span>
+      <div class="project-name">Image Denoising Autoencoder</div>
+      <div class="project-algo">Convolutional Autoencoder · Image Restoration</div>
+      <p class="project-desc">Developing an autoencoder that learns to reconstruct cleaner images from noisy inputs, with experiments in noise generation, reconstruction loss, and visual quality evaluation.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">Autoencoder</span><span class="stack-tag">Image Processing</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-icon">⚡</span>
+      <div class="project-name">Appliance Energy Disaggregation</div>
+      <div class="project-algo">Autoencoder · Energy Analytics</div>
+      <p class="project-desc">Working on an autoencoder-based approach to analyze household energy measurements and explore separating appliance-level usage patterns from aggregate power signals.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">Autoencoder</span><span class="stack-tag">Time-Series Data</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-icon">✍️</span>
+      <div class="project-name">Handwritten Digit Generation</div>
+      <div class="project-algo">Generative Adversarial Network (GAN)</div>
+      <p class="project-desc">Experimenting with a GAN architecture to generate synthetic handwritten digit images and assess how the generator improves as it trains against a discriminator.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">GAN</span><span class="stack-tag">Deep Learning</span></div>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-icon">🩻</span>
+      <div class="project-name">Chest X-Ray Classification Web App</div>
+      <div class="project-algo">CNN · Medical Image Classification</div>
+      <p class="project-desc">Planning and developing a web application that uses a CNN to classify chest X-ray images, with attention to dataset preparation, evaluation, and clear communication that predictions are experimental and not a substitute for medical advice.</p>
+      <div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">TensorFlow / Keras</span><span class="stack-tag">CNN</span><span class="stack-tag">Flask</span><span class="stack-tag">Image Classification</span></div>
     </div>
 
   </div>
@@ -792,7 +853,7 @@
   <div class="timeline">
 
     <div class="timeline-item reveal">
-      <div class="timeline-dates">SEP 2022 — JUN 2025</div>
+      <div class="timeline-dates">APR 2022 — JUN 2025</div>
       <div class="timeline-title">Associate Software Engineer — AI & Backend</div>
       <div class="timeline-company">CentrePal Lanka (Pvt) Ltd · Colombo, Sri Lanka</div>
       <div class="timeline-tech">C# · .NET Core · Azure OpenAI · RAG · Azure AI Search · Azure Blob Storage · Azure AI Translator · Azure AI Language · Power BI · MongoDB · PostgreSQL</div>
